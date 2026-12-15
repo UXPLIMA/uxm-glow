@@ -1,0 +1,58 @@
+name: uxmGlow
+version: '${version}'
+main: com.uxplima.glow.bootstrap.GlowPlugin
+loader: com.uxplima.glow.bootstrap.GlowLoader
+api-version: '26.2'
+authors: ['UXPLIMA']
+description: 'Let a player choose the colour they glow in.'
+website: 'https://www.uxplima.com'
+folia-supported: true
+
+dependencies:
+  server:
+    floodgate:
+      load: BEFORE
+      required: false
+    Geyser-Spigot:
+      load: BEFORE
+      required: false
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+    Vault:
+      load: BEFORE
+      required: false
+    mcMMO:
+      load: BEFORE
+      required: false
+
+permissions:
+  uxmglow.language:
+    description: 'Read this plugin in a language of your own.'
+    default: true
+  uxmglow.admin.language:
+    description: Set or clear the language another player reads
+    default: op
+  uxmglow.use:
+    description: Open the glow menu and turn your own glow on or off
+    default: true
+
+  uxmglow.colour.*:
+    description: Every colour, including the ones a later release adds
+    default: op
+  uxmglow.cycle:
+    description: Glow in a colour that changes rather than one that stays
+    default: op
+
+  uxmglow.admin.*:
+    description: Everything an operator does with this plugin
+    default: op
+  uxmglow.admin.doctor:
+    description: Ask how this plugin is
+    default: op
+  uxmglow.admin.version:
+    description: Read the version this server runs
+    default: op
+  uxmglow.admin.reload:
+    description: Read the configuration and the colours again
+    default: op
